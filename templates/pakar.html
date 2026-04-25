@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diagnosa Tanaman</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="info">
+        <h3>🌿 Sistem Pakar Tanaman</h3>
+        <p>
+            Tanaman sering mengalami masalah seperti layu, daun kuning, atau pertumbuhan lambat.
+            Sistem ini membantu Anda mendiagnosis masalah tanaman berdasarkan gejala yang terlihat.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>Cek Kondisi Tanaman</h2>
+
+        <p>Pilih gejala yang terjadi:</p>
+
+        <div class="opsi">
+            <label><input type="checkbox" value="kuning"> Daun menguning</label>
+            <label><input type="checkbox" value="kering"> Tanah kering</label>
+            <label><input type="checkbox" value="layu"> Tanaman layu</label>
+            <label><input type="checkbox" value="lemah"> Batang lemah</label>
+            <label><input type="checkbox" value="bercak"> Ada bercak pada daun</label>
+        </div>
+
+        <button onclick="diagnosa()">Diagnosa</button>
+
+        <div id="hasil" style="display:none;">
+            <h3 id="output"></h3>
+        </div>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
